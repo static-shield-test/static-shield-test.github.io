@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Origin Lock Testbed</title>
+	<atom:link href="https://static-shield-test.github.io/feed/" rel="self" type="application/rss+xml" />
+	<link>https://static-shield-test.github.io</link>
+	<description></description>
+	<lastBuildDate>Sun, 13 Dec 2026 13:45:34 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+	<item>
+		<title>News item 1</title>
+		<link>https://static-shield-test.github.io/news-item-1/</link>
+					<comments>https://static-shield-test.github.io/news-item-1/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 05:33:07 +0000</pubDate>
+				<category><![CDATA[Department 2]]></category>
+		<category><![CDATA[theme-2]]></category>
+		<category><![CDATA[theme-8]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/news-item-1/</guid>
+
+					<description><![CDATA[Section for item 1 Paragraph 1 of item 1. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2 class="wp-block-heading">Section for item 1</h2>
+<p class="wp-block-paragraph">Paragraph 1 of item 1. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 2 of item 1. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 3 of item 1. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 4 of item 1. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<ul class="wp-block-list"><li>First point</li><li>Second point</li><li>Third point</li></ul>]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/news-item-1/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>News item 2</title>
+		<link>https://static-shield-test.github.io/news-item-2/</link>
+					<comments>https://static-shield-test.github.io/news-item-2/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 04:33:07 +0000</pubDate>
+				<category><![CDATA[Department 3]]></category>
+		<category><![CDATA[theme-15]]></category>
+		<category><![CDATA[theme-3]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/news-item-2/</guid>
+
+					<description><![CDATA[Chaos1797169532614774000]]></description>
+										<content:encoded><![CDATA[<p>Chaos1797169532614774000</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/news-item-2/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>News item 3</title>
+		<link>https://static-shield-test.github.io/news-item-3/</link>
+					<comments>https://static-shield-test.github.io/news-item-3/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 03:33:07 +0000</pubDate>
+				<category><![CDATA[Department 4]]></category>
+		<category><![CDATA[theme-22]]></category>
+		<category><![CDATA[theme-4]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/news-item-3/</guid>
+
+					<description><![CDATA[Chaos1797165599154448000]]></description>
+										<content:encoded><![CDATA[<p>Chaos1797165599154448000</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/news-item-3/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>News item 4</title>
+		<link>https://static-shield-test.github.io/news-item-4/</link>
+					<comments>https://static-shield-test.github.io/news-item-4/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 02:33:07 +0000</pubDate>
+				<category><![CDATA[Department 5]]></category>
+		<category><![CDATA[theme-29]]></category>
+		<category><![CDATA[theme-5]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/news-item-4/</guid>
+
+					<description><![CDATA[Section for item 4 Paragraph 1 of item 4. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2 class="wp-block-heading">Section for item 4</h2>
+<p class="wp-block-paragraph">Paragraph 1 of item 4. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 2 of item 4. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 3 of item 4. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 4 of item 4. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<ul class="wp-block-list"><li>First point</li><li>Second point</li><li>Third point</li></ul>]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/news-item-4/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>News item 5</title>
+		<link>https://static-shield-test.github.io/news-item-5/</link>
+					<comments>https://static-shield-test.github.io/news-item-5/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 01:33:07 +0000</pubDate>
+				<category><![CDATA[Department 6]]></category>
+		<category><![CDATA[theme-36]]></category>
+		<category><![CDATA[theme-6]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/news-item-5/</guid>
+
+					<description><![CDATA[Section for item 5 Paragraph 1 of item 5. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2 class="wp-block-heading">Section for item 5</h2>
+<p class="wp-block-paragraph">Paragraph 1 of item 5. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 2 of item 5. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 3 of item 5. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 4 of item 5. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<ul class="wp-block-list"><li>First point</li><li>Second point</li><li>Third point</li></ul>]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/news-item-5/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>News item 6</title>
+		<link>https://static-shield-test.github.io/news-item-6/</link>
+					<comments>https://static-shield-test.github.io/news-item-6/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 00:33:07 +0000</pubDate>
+				<category><![CDATA[Department 7]]></category>
+		<category><![CDATA[theme-43]]></category>
+		<category><![CDATA[theme-7]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/news-item-6/</guid>
+
+					<description><![CDATA[Section for item 6 Paragraph 1 of item 6. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2 class="wp-block-heading">Section for item 6</h2>
+<p class="wp-block-paragraph">Paragraph 1 of item 6. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 2 of item 6. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 3 of item 6. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 4 of item 6. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<ul class="wp-block-list"><li>First point</li><li>Second point</li><li>Third point</li></ul>]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/news-item-6/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>News item 7</title>
+		<link>https://static-shield-test.github.io/news-item-7/</link>
+					<comments>https://static-shield-test.github.io/news-item-7/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 23:33:07 +0000</pubDate>
+				<category><![CDATA[Department 8]]></category>
+		<category><![CDATA[theme-50]]></category>
+		<category><![CDATA[theme-8]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/news-item-7/</guid>
+
+					<description><![CDATA[Section for item 7 Paragraph 1 of item 7. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2 class="wp-block-heading">Section for item 7</h2>
+<p class="wp-block-paragraph">Paragraph 1 of item 7. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 2 of item 7. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 3 of item 7. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<p class="wp-block-paragraph">Paragraph 4 of item 7. Public information written for the static copy test. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+<ul class="wp-block-list"><li>First point</li><li>Second point</li><li>Third point</li></ul>]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/news-item-7/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Post 1</title>
+		<link>https://static-shield-test.github.io/post-1/</link>
+					<comments>https://static-shield-test.github.io/post-1/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 22:52:40 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/post-1/</guid>
+
+					<description><![CDATA[]]></description>
+										<content:encoded><![CDATA[]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/post-1/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Post 2</title>
+		<link>https://static-shield-test.github.io/post-2/</link>
+					<comments>https://static-shield-test.github.io/post-2/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 22:52:40 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/post-2/</guid>
+
+					<description><![CDATA[]]></description>
+										<content:encoded><![CDATA[]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/post-2/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Post 3</title>
+		<link>https://static-shield-test.github.io/post-3/</link>
+					<comments>https://static-shield-test.github.io/post-3/#respond</comments>
+		
+		<dc:creator><![CDATA[]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 22:52:40 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://static-shield-test.github.io/post-3/</guid>
+
+					<description><![CDATA[]]></description>
+										<content:encoded><![CDATA[]]></content:encoded>
+					
+					<wfw:commentRss>https://static-shield-test.github.io/post-3/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

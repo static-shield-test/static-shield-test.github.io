@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://static-shield-test.github.io/sitemap.xml
